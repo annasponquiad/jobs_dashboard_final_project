@@ -41,8 +41,6 @@ I created two fixed KPI cards to display the overall number of job listings and 
 
 A horizontal bar chart allows users to compare demand across job titles, while a line chart shows how demand changed throughout the year.
 
-Initially, I included numerical labels on the line chart. However, I found that these made the visual unnecessarily cluttered, particularly where several lines were close together. I removed them and retained the information within the tooltips.
-
 **Key findings:**
 
 - Approximately 479,000 job listings were recorded in the dataset.
