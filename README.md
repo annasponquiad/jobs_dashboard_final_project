@@ -33,7 +33,7 @@ The project also gave me an opportunity to investigate data quality, challenge m
 
 ### Page 1 – Job Market Demand
 
-![Job Market Demand Dashboard](jobs_dashboard_final_project_page1.webp)
+![Job Market Demand Dashboard](jobs_dashboard_final_project_page1.PNG)
 
 The first page provides an overview of the data job market throughout 2024.
 
@@ -52,7 +52,7 @@ Initially, I included numerical labels on the line chart. However, I found that 
 
 ### Page 2 – Salary and Job Demand
 
-![Salary and Job Demand Dashboard](jobs_dashboard_final_project_page2.webp)
+![Salary and Job Demand Dashboard](jobs_dashboard_final_project_page2.PNG)
 
 The second page explores whether the roles with the highest demand also offer the highest median annual salaries.
 
